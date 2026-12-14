@@ -380,5 +380,14 @@
   "caption": "What is shock?\nA life-threatening condition where the circulation fails and the vital organs do not get enough oxygen.\nSigns: pale cold clammy skin, a fast weak pulse, fast shallow breathing.\nLay them down and raise the legs if the injuries allow it.\nCall 999.\nLoosen tight clothing and keep them warm.\nWatch their breathing and response.\n\nSource: St John Ambulance, shock.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #shock #firstaidtips #emergencyfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #lifesaving",
   "ca9": "PASS CA9_VIDEO_REVIEW_66.md",
   "note": "FIX-LOW: source is St John Ambulance (no NHS shock page); 'circulation fails' and 'watch breathing' are paraphrases; SJA also says treat any visible cause first, video omits this (safe); raised legs mostly out of frame; small pale square on blanket at 25.3 s; faint glints on phone fade-out. Boss may review."
+ },
+ {
+  "topic": "eye-injuries",
+  "file": "videos/eye-injuries.mp4",
+  "length_s": 35.4,
+  "title": "What do you do for an eye injury?",
+  "caption": "What is an eye injury?\nDamage to the eye from dust or grit or a chemical splash.\nSigns: pain, redness and watering, blurred vision or loss of sight, sensitive to light.\nTell them not to rub the eye.\nRinse loose dust or grit with clean water.\nIf an object is stuck in the eye do not remove it.\nA chemical splash, an object in the eye or any change in sight needs urgent medical help.\n\nSource: St John Ambulance, eye injury first aid. NHS, eye injuries.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #eyeinjury #eyesafety #firstaidtips #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #eyecare",
+  "ca9": "PASS CA9_VIDEO_REVIEW_67.md",
+  "note": "FIX-LOW: the video has no 'get urgent help or 999' line (NHS and SJA say chemical splash, object in eye or change in sight need 999 or A&E); the caption adds it. Boss may want a rebuild with a closing 999 beat. Close-up is abstract; water drops overlap the caption at 17-24 s; 'from the nose side outwards' is SJA's inner-corner rinse."
  }
 ]
