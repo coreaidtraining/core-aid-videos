@@ -124,11 +124,11 @@
  {
   "topic": "explainer-heart-attack-vs-cardiac-arrest",
   "file": "videos/heart-attack-vs-cardiac-arrest-explainer.mp4",
-  "length_s": 39.3,
+  "length_s": 44.8,
   "title": "Heart attack or cardiac arrest?",
-  "caption": "Heart attack or cardiac arrest? They are not the same thing.\nA heart attack happens when circulation to the heart is blocked. Signs include crushing or squeezing chest pain that may spread to the arm, neck or jaw.\nCall 999. Sit them on the floor with knees bent and back supported. Keep checking they're still responding and breathing.\nCardiac arrest is different: the heart stops suddenly and they lose consciousness. If someone stops responding and stops breathing, start CPR.\n\nSource: NHS, Heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #cardiacarrest #cpr #hearthealth #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #chestpain #lifesaving",
-  "ca9": "HOLD CA9 VIDEO CHECK PASS but line 'stops breathing' should read 'not breathing or not breathing normally' (RCUK); 'knees bent' posture is NHS-only. Rebuild queued.",
-  "note": "Scheduler: do not book until ca9 starts with PASS."
+  "caption": "Heart attack or cardiac arrest? They are not the same thing.\nA heart attack happens when circulation to the heart is blocked. Signs include crushing or squeezing chest pain that may spread to the arm, neck or jaw.\nCall 999. Sit or lie them in a comfortable position. Keep checking they're still responding and breathing.\nCardiac arrest is different: the heart stops suddenly and they lose consciousness. If they're unresponsive and not breathing normally, call 999 and start CPR. Use a defibrillator as soon as one is available. Anyone can use one.\n\nSource: Resuscitation Council UK, 2025 Guidelines (first aid, adult basic life support); NHS, Heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #cardiacarrest #cpr #hearthealth #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #chestpain #lifesaving",
+  "ca9": "PASS studio/explainer/heart/CA9_VIDEO_CHECK.md (round 3, RCUK wording)",
+  "note": "Boss is first reviewer."
  },
  {
   "topic": "explainer-anaphylaxis",
