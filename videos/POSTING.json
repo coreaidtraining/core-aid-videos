@@ -138,5 +138,14 @@
   "caption": "What do you do in a severe allergic reaction?\nA severe allergic reaction can happen very quickly. It can be caused by food, medicine or insect stings.\nSigns include a swollen throat and tongue, difficulty breathing or swallowing and feeling faint.\nUse their adrenaline auto-injector if they have one. Call 999 and say you think it's anaphylaxis.\nLie them down and raise their legs. If breathing is hard, sit them up slowly. Do not let them stand or walk, even if they feel better.\n\nSource: NHS, Anaphylaxis.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #anaphylaxis #allergy #allergicreaction #foodallergy #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #allergyawareness #schoolsafety",
   "ca9": "PASS studio/explainer/anaphylaxis/CA9_VIDEO_CHECK.md",
   "note": "Matches RCUK (999, lie down, adrenaline). 'Raise their legs' is NHS-only wording, not on the saved RCUK page. Boss is first reviewer."
+ },
+ {
+  "topic": "cardiac-arrest-baby-v1-what-happens",
+  "file": "videos/cardiac-arrest-baby-v1-what-happens.mp4",
+  "length_s": 18.8,
+  "title": "What happens in a cardiac arrest in a baby?",
+  "caption": "What happens in a cardiac arrest in a baby?\nThe baby's heart stops pumping and circulation stops.\nIn babies it is often caused by breathing or circulation problems.\n\nSource: Resuscitation Council UK, paediatric Basic Life Support.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #babyfirstaid #paediatricfirstaid #firstaidtraining #cardiacarrest #cpr #nurserysafety #childcare #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #earlyyears #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_24.md",
+  "note": "FIX-LOW sources only: RCUK page covers infants, children and adolescents together."
  }
 ]
