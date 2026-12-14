@@ -389,5 +389,14 @@
   "caption": "What is an eye injury?\nDamage to the eye from dust or grit or a chemical splash.\nSigns: pain, redness and watering, blurred vision or loss of sight, sensitive to light.\nTell them not to rub the eye.\nRinse loose dust or grit with clean water.\nIf an object is stuck in the eye do not remove it.\nA chemical splash, an object in the eye or any change in sight needs urgent medical help.\n\nSource: St John Ambulance, eye injury first aid. NHS, eye injuries.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #eyeinjury #eyesafety #firstaidtips #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #eyecare",
   "ca9": "PASS CA9_VIDEO_REVIEW_67.md",
   "note": "FIX-LOW: the video has no 'get urgent help or 999' line (NHS and SJA say chemical splash, object in eye or change in sight need 999 or A&E); the caption adds it. Boss may want a rebuild with a closing 999 beat. Close-up is abstract; water drops overlap the caption at 17-24 s; 'from the nose side outwards' is SJA's inner-corner rinse."
+ },
+ {
+  "topic": "high-sugar-level",
+  "file": "videos/high-sugar-level.mp4",
+  "length_s": 34.7,
+  "title": "Diabetes: high sugar level",
+  "caption": "What is a high sugar level?\nThe sugar level of a person with diabetes rises too high.\nSigns: very thirsty and passing urine often, tired with blurred vision, breath that smells fruity.\nCall 999 or get urgent medical help.\nFollow their care plan if they have one.\nWatch their breathing and response.\nA first aider does not give insulin.\n\nSource: NHS, hyperglycaemia.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #diabetesawareness #highsugar #hyperglycaemia #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_68.md",
+  "note": "FIX-LOW: 'Follow their care plan', 'Watch their breathing and response' and 'A first aider does not give insulin' are not verbatim on the NHS page (safe direction); tiny glints on the phone fade. Neutral file name on purpose (shadow-ban word list). Boss may review."
  }
 ]
