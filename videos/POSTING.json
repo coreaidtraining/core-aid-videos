@@ -9,14 +9,6 @@
   "note": "ALREADY BOOKED in Metricool for Mon 14 Dec 15:00 (post 466828917, made by CA7 before auto-scheduler): do not book again. | NEWER BUILD READY: videos/chest-compressions_look6.mp4 (look6: interlocked grip, side-view dip, target visible; CA9 PASS CA9_VIDEO_REVIEW_21.md). Not swapped in: the look4 file is already booked (Metricool 466828917). Boss to choose; scheduler must not book the look6 file as a second post."
  },
  {
-  "topic": "seizure-v2-signs",
-  "file": "videos/seizure-v2-signs.mp4",
-  "length_s": 30.0,
-  "title": "What are the signs of a seizure?",
-  "caption": "What are the signs of a seizure?\nA seizure is a sudden burst of electrical activity in the brain.\nSudden collapse and the body goes stiff. Jerking movements. Some seizures are just a blank stare.\nAfterwards they are confused and sleepy.\n\nSource: NHS epilepsy information.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-  "ca9": "HOLD: 'sudden burst' wording is not on a saved NHS page (CA9 14 Dec); reworded version being rebuilt. Do not schedule this file."
- },
- {
   "topic": "cardiac-arrest-child-v1-what-happens",
   "file": "videos/cardiac-arrest-child-v1-what-happens.mp4",
   "length_s": 18.7,
@@ -489,5 +481,14 @@
   "caption": "What is a low sugar level?\nThe sugar level of a person with diabetes drops too low.\nSigns: hungry shaky and sweating. A fast pounding heartbeat. Confused or behaving oddly.\nStay with them.\nIf they are awake give a fast-acting sugar for example fruit juice.\nIf they do not improve or get worse call 999.\n\nSource: NHS, hypoglycaemia. St John Ambulance, diabetes first aid.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #hypo #hypoglycaemia #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #999",
   "ca9": "PASS CA9_VIDEO_REVIEW_82.md",
   "note": "Replaces the held version (CA9 57). FIX-LOW: 'or get worse' not verbatim on NHS or SJA pages (NHS 999 trigger is narrower: not responding normally or unconscious); no explicit 'no food or drink if unconscious' line ('if awake' covers it); stray SLOW MOTION label over lungs view on 'Stay with them'. Boss may review."
+ },
+ {
+  "topic": "seizure-v2-signs",
+  "file": "videos/seizure-v2-signs.mp4",
+  "length_s": 33.0,
+  "title": "What are the signs of a seizure?",
+  "caption": "What are the signs of a seizure?\nEpilepsy happens when the normal electrical activity in the brain changes. Epilepsy is a condition that affects the brain and causes seizures.\nThe body may go stiff or floppy and they may fall. Jerking movements. They may stare into space and not respond normally.\nAfterwards they need time to recover.\n\nSource: NHS, epilepsy.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #seizure #epilepsy #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #ukfirstaid #nhs",
+  "ca9": "PASS CA9_VIDEO_REVIEW_84.md",
+  "note": "FIX-LOW sources only: epilepsy definition wording is loose (sources define a seizure as the burst of activity and epilepsy as repeated seizures); the two definition lines overlap."
  }
 ]
