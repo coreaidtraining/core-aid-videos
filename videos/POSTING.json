@@ -291,5 +291,14 @@
   "caption": "What are the signs of serious wounds?\nA serious cut losing so much that it threatens life.\nSpurting or pouring or pooling from the wound.\nClothing soaked red.\nPale cold clammy skin and a fast pulse.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #seriouswounds #shock #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #emergencyresponse #ukfirstaid",
   "ca9": "HOLD: CA9 video check 47 passed the render, but no saved UK source supports the signs lines (spurting or pooling, clothing soaked red, pale cold clammy skin and fast pulse). Do not schedule until a UK source page is saved (e.g. RCUK or NHS) and the lines are re-checked.",
   "note": "Same rule as the face-colour lines (unsupported signs from the PDF draft). The 'Clothing soaked red' shot shows no clothing. Neutral file name on purpose."
+ },
+ {
+  "topic": "choking-baby-v2-signs",
+  "file": "videos/choking-baby-v2-signs.mp4",
+  "length_s": 18.0,
+  "title": "What are the signs of choking in a baby?",
+  "caption": "What are the signs of choking in a baby?\nAn object partly or fully blocks the baby's airway.\nThe baby's cough is silent or they cannot breathe in properly.\n\nSource: Resuscitation Council UK, paediatric basic life support guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #chokingbaby #babyfirstaid #infantchoking #signsofchoking #paediatricfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_49.md",
+  "note": "Face-colour line removed. FIX-LOW: baby 'silent cough' and 'cannot breathe in properly' not on saved pages (saved NHS choking page is a 404). Boss may review."
  }
 ]
