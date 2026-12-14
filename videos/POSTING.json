@@ -416,5 +416,14 @@
   "caption": "Something stuck in an ear or nose?\nDo not push or poke at it.\nDo not try to remove it.\nTake them to hospital.\nButton batteries and magnets are urgent. If they struggle to breathe get emergency help straight away.\n\nSource: St John Ambulance, foreign objects (ear and nose). Sheffield Children's NHS Foundation Trust, foreign object in the nose.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #objectinnose #objectinear #childsafety #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #parenting",
   "ca9": "PASS CA9_VIDEO_REVIEW_70.md",
   "note": "FIX-LOW: no urgency line in video (caption adds it); no object drawn, close-ups abstract; no NHS page exists, lines 4 and 7 rest on search summaries of St John Ambulance Cymru. Boss may review."
+ },
+ {
+  "topic": "spinal-injury",
+  "file": "videos/spinal-injury.mp4",
+  "length_s": 36.9,
+  "title": "What is a spinal injury and what do you do?",
+  "caption": "What is a spinal injury?\nDamage to the bones of the spine or to the spinal cord.\nSigns: pain in the neck or back. Weakness or they cannot move the arms or legs. Numbness tingling or burning.\nTell them not to move. Call 999.\nAsk them to keep their own head and neck still.\nDo not move them unless they are in danger.\n\nSource: St John Ambulance, spinal injury. NHS, back pain. Resuscitation Council UK, first aid guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #spinalinjury #neckinjury #backinjury #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #999",
+  "ca9": "PASS CA9_VIDEO_REVIEW_72.md",
+  "note": "FIX-LOW: definition line not word for word on a UK page (NHS spinal cord pages 404); manikin looks side-lying from about 17 s, could mix with keep-still message; 'if they are awake' dropped from step line; tight abstract neck close-up. Boss may review."
  }
 ]
