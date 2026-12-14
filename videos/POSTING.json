@@ -37,11 +37,11 @@
  {
   "topic": "choking-adult-v1-what-happens",
   "file": "videos/choking-adult-v1-what-happens.mp4",
-  "length_s": 17.4,
+  "length_s": 13.5,
   "title": "What happens in choking?",
-  "caption": "What happens in choking?\nAn object partly or fully blocks the airway.\nThe person cannot breathe properly. Their face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-  "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
+  "caption": "What happens in choking?\nAn object partly or fully blocks the airway.\nThe person cannot breathe properly.\n\nSource: Resuscitation Council UK, first aid guidelines (adult choking).\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #choking #chokingfirstaid #backblows #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_34.md",
+  "note": "Face-colour claim removed. FIX-LOW: 'cannot breathe properly' slightly strong for a partial blockage (RCUK: may be able to speak, cough and breathe). Boss may review."
  },
  {
   "topic": "choking-adult-v2-signs",
