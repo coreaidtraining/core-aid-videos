@@ -32,6 +32,28 @@
     }
    ],
    "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (report CA9_VIDEO_REPORT.md in core-aid-hq studio/reels/episode/long_ep02_bee_sting)"
+  },
+  {
+   "episode": 3,
+   "file": "videos/long/manny-and-the-sunny-day.mp4",
+   "length_s": 244,
+   "title": "Manny and the Sunny Day | What to do when the sun makes skin sore | First aid for kids",
+   "description": "Manny and his friends are at the seaside when Kai's skin gets hot and sore from the sun. Join in and learn what to do, with a song to sing along to. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS Sunburn page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheSunnyDay #KidsFirstAid #FirstAidForKids #Sunburn #SunburnForKids #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Sunny Day",
+    "kids first aid",
+    "first aid for kids",
+    "sunburn for kids",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-sunny-day.jpg",
+   "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (reports CA9_VIDEO_REPORT.md and CA9_VIDEO_REPORT_fix.md in core-aid-hq studio/reels/episode/long_ep03_sunburn)"
   }
  ],
  "shorts": [
@@ -58,6 +80,34 @@
     "bee sting",
     "kids first aid",
     "wash and cool",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS 14 Dec 2026 (report CA9_SHORTS_REPORT.md, cut from the CA9-passed episode)"
+  },
+  {
+   "file": "videos/long/shorts/ep03-short1-out-of-the-sun.mp4",
+   "episode": "Manny and the Sunny Day | What to do when the sun makes skin sore | First aid for kids",
+   "title": "Hot and sore from the sun? Tell a grown-up #Shorts",
+   "description": "Kai's skin feels hot and sore after a long time in the sun. A grown-up gets him out of the sun as soon as possible.\n\nSource: NHS Sunburn page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #Sunburn #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheSunnyDay #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "sunburn",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS 14 Dec 2026 (report CA9_SHORTS_REPORT.md, cut from the CA9-passed episode)"
+  },
+  {
+   "file": "videos/long/shorts/ep03-short2-cool-not-icy.mp4",
+   "episode": "Manny and the Sunny Day | What to do when the sun makes skin sore | First aid for kids",
+   "title": "Cool skin and no ice after sunburn #Shorts",
+   "description": "After too much sun a grown-up cools the skin with a cool shower or bath or a damp towel and gives water to drink. No ice and no ice packs.\n\nSource: NHS Sunburn page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #Sunburn #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheSunnyDay #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "sunburn",
+    "kids first aid",
+    "cool skin",
     "Manny",
     "kids safety"
    ],
