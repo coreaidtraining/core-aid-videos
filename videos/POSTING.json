@@ -351,5 +351,14 @@
   "caption": "What is a splinter and what do you do?\nA splinter is a small piece of wood or glass or metal stuck in the skin.\nClean the area with soap and water. Pull it out with clean tweezers the way it went in. Wash the area again and pat it dry then cover it.\nIf it is deep or will not come out get medical advice.\n\nSource: St John Ambulance, splinter first aid advice.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #splinter #splinters #minorinjury #woundcare #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #firstaidtips #ukfirstaid",
   "ca9": "PASS CA9_VIDEO_REVIEW_59.md",
   "note": "Rebuilt after CA9 55 FIX (squeeze line removed, redness sign removed, soap-and-water pill). UK source: St John Ambulance splinter page (no NHS splinter page exists). FIX-LOW: 'pain where it went in' and 'wash again' are generic hygiene, not SJA quotes; optional 'leave it and get medical advice' for deep splinters. Boss may review."
+ },
+ {
+  "topic": "head-injury",
+  "file": "videos/head-injury.mp4",
+  "length_s": 34.8,
+  "title": "What is a head injury and what do you do?",
+  "caption": "What is a head injury and what do you do?\nAny blow to the head.\nSigns: any loss of response even brief, a headache that gets worse, drowsy or confused or memory loss.\nHold a cold compress on the bump. Watch them closely. Signs can appear hours later.\nCall 999 for any serious sign. With a serious head injury assume the neck may be injured too.\n\nSource: NHS, head injury and concussion.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #headinjury #concussion #headinjuryfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #firstaidtips #ukfirstaid #workplacefirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_60.md",
+  "note": "First 3D video built on the phone engine fix: 999 phone fade clean. FIX-LOW: 'headache that gets worse', 'signs can appear hours later' and the neck line are broader than the NHS 999 list (safe direction); optional rewrite 'Call 999 if they do not wake or get worse'. Boss may review."
  }
 ]
