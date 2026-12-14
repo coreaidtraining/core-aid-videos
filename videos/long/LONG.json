@@ -120,6 +120,28 @@
    ],
    "thumbnail": "videos/long/manny-and-the-wobbly-assembly.jpg",
    "ca9": "HOLD: Esin rule 14 Dec: original puppets only. Ep 6 has two newly drawn figures (Grandad lying, Kai on bench). Being remade puppets-only. Do not schedule. (was: PASS CA9 VIDEO CHECK: PASS (script round 2, video check FIX )"
+  },
+  {
+   "episode": 7,
+   "file": "videos/long/manny-and-the-twisty-ankle.mp4",
+   "length_s": 208,
+   "title": "Manny and the Twisty Ankle | What to do if someone hurts their ankle | First aid for kids",
+   "description": "Kai twists his ankle while playing football. Join Manny and friends to learn what a grown-up does for a sore ankle, with a song to sing along to and a rest, ice, wrap game. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS Sprains and strains page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheTwistyAnkle #KidsFirstAid #FirstAidForKids #AnkleInjury #SportsSafety #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Twisty Ankle",
+    "kids first aid",
+    "first aid for kids",
+    "sprains for kids",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-twisty-ankle.jpg",
+   "ca9": "PASS CA9 VIDEO CHECK: PASS (script 3 rounds, video check FIX fixed, delta PASS)"
   }
  ],
  "shorts": [
@@ -262,6 +284,34 @@
     "kids safety"
    ],
    "ca9": "HOLD: Esin rule 14 Dec: original puppets only (uses Ep 6 drawn figures). Do not schedule."
+  },
+  {
+   "file": "videos/long/shorts/ep07-short1-twisted-ankle.mp4",
+   "episode": "Manny and the Twisty Ankle | What to do if someone hurts their ankle | First aid for kids",
+   "title": "Hurt your ankle? Tell a grown-up #Shorts",
+   "description": "Kai twists his ankle playing football. He tells a grown-up straight away. A grown-up helps him rest his foot and try not to put any weight on it.\n\nSource: NHS Sprains and strains page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #SprainsForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheTwistyAnkle #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "sprains for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS"
+  },
+  {
+   "file": "videos/long/shorts/ep07-short2-ice-and-wrap.mp4",
+   "episode": "Manny and the Twisty Ankle | What to do if someone hurts their ankle | First aid for kids",
+   "title": "Sore ankle? Rest, ice, wrap #Shorts",
+   "description": "A grown-up wraps a bag of frozen vegetables in a tea towel and holds it on a sore ankle for a short time. A grown-up avoids hot baths and heat packs for the first couple of days and wraps a bandage around the ankle to support it.\n\nSource: NHS Sprains and strains page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #SprainsForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheTwistyAnkle #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "sprains for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS"
   }
  ]
 }
