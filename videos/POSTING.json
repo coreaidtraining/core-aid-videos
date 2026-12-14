@@ -1,5 +1,14 @@
 [
   {
+    "topic": "chest-compressions",
+    "file": "videos/chest-compressions.mp4",
+    "length_s": 29.6,
+    "title": "How do you do chest compressions?",
+    "caption": "How do you do chest compressions?\nHeel of one hand on the lower half of the breastbone. Place your other hand on top. Interlock your fingers.\nKeep your arms straight and your shoulders above the chest.\nLet the chest come back up fully after each push. Do not lean on the chest.\n\nSource: Resuscitation Council UK adult basic life support guidelines, 2025.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #chestcompressions #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #cardiacarrest #safetyfirst #workplacefirstaid #ukfirstaid",
+    "ca9": "PASS CA9_VIDEO_REVIEW_2.md (look4 file as posted; every line supported by RCUK adult BLS page rcuk_adult_bls_10Dec.txt)",
+    "note": "ALREADY BOOKED in Metricool for Mon 14 Dec 15:00 (post 466828917, made by CA7 before auto-scheduler): do not book again."
+  },
+  {
     "topic": "seizure-v2-signs",
     "file": "videos/seizure-v2-signs.mp4",
     "length_s": 30.0,
