@@ -325,7 +325,8 @@
   "length_s": 36.4,
   "title": "What do you do if a baby is not breathing?",
   "caption": "What do you do if a baby is not breathing?\n\nSource: Resuscitation Council UK, paediatric basic life support guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #babyfirstaid #babycpr #infantcpr #paediatricfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
-  "ca9": "HOLD: CA9 56 FIX (small): black phone glitch for about 0.4 s at 4.8-5.2 s just before the lit phone arrives. Words, 999 beat and RCUK lines all pass. Do not schedule until fixed or boss accepts the 0.4 s blemish."
+  "ca9": "PASS CA9_VIDEO_REVIEW_62.md",
+  "note": "FIX-LOW (cosmetic): baby head cuts a small notch in the phone corner; faint glints at 9.1 s phone fade-out. Words say no breath count on purpose (RCUK says five initial breaths). Earlier black-block fault fixed. Boss may review."
  },
  {
   "topic": "low-sugar-level",
