@@ -1,63 +1,72 @@
 [
-  {
-    "topic": "chest-compressions",
-    "file": "videos/chest-compressions.mp4",
-    "length_s": 29.6,
-    "title": "How do you do chest compressions?",
-    "caption": "How do you do chest compressions?\nHeel of one hand on the lower half of the breastbone. Place your other hand on top. Interlock your fingers.\nKeep your arms straight and your shoulders above the chest.\nLet the chest come back up fully after each push. Do not lean on the chest.\n\nSource: Resuscitation Council UK adult basic life support guidelines, 2025.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #chestcompressions #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #cardiacarrest #safetyfirst #workplacefirstaid #ukfirstaid",
-    "ca9": "PASS CA9_VIDEO_REVIEW_2.md (look4 file as posted; every line supported by RCUK adult BLS page rcuk_adult_bls_10Dec.txt)",
-    "note": "ALREADY BOOKED in Metricool for Mon 14 Dec 15:00 (post 466828917, made by CA7 before auto-scheduler): do not book again."
-  },
-  {
-    "topic": "seizure-v2-signs",
-    "file": "videos/seizure-v2-signs.mp4",
-    "length_s": 30.0,
-    "title": "What are the signs of a seizure?",
-    "caption": "What are the signs of a seizure?\nA seizure is a sudden burst of electrical activity in the brain.\nSudden collapse and the body goes stiff. Jerking movements. Some seizures are just a blank stare.\nAfterwards they are confused and sleepy.\n\nSource: NHS epilepsy information.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-    "ca9": "HOLD: 'sudden burst' wording is not on a saved NHS page (CA9 14 Dec); reworded version being rebuilt. Do not schedule this file."
-  },
-  {
-    "topic": "cardiac-arrest-child-v1-what-happens",
-    "file": "videos/cardiac-arrest-child-v1-what-happens.mp4",
-    "length_s": 18.7,
-    "title": "What happens in a cardiac arrest in a child?",
-    "caption": "What happens in a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops.\nIn children it is most often caused by a breathing problem.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-    "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-    "note": "No public source line yet: wording is from Esin's 12 Dec PDF draft; CA9 says RCUK page is broader. Add a UK source line before scheduling or post as is."
-  },
-  {
-    "topic": "cardiac-arrest-child-v2-signs",
-    "file": "videos/cardiac-arrest-child-v2-signs.mp4",
-    "length_s": 18.9,
-    "title": "What are the signs of a cardiac arrest in a child?",
-    "caption": "What are the signs of a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops. The child is unresponsive.\nNot breathing or not breathing normally.\n\nSource: Resuscitation Council UK, Basic Life Support (CPR) FAQs.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-    "ca9": "PASS CA9_VIDEO_REVIEW_3.md",
-    "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
-  },
-  {
-    "topic": "choking-adult-v1-what-happens",
-    "file": "videos/choking-adult-v1-what-happens.mp4",
-    "length_s": 17.4,
-    "title": "What happens in choking?",
-    "caption": "What happens in choking?\nAn object partly or fully blocks the airway.\nThe person cannot breathe properly. Their face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-    "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-    "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
-  },
-  {
-    "topic": "choking-adult-v2-signs",
-    "file": "videos/choking-adult-v2-signs.mp4",
-    "length_s": 26.4,
-    "title": "What are the signs of choking?",
-    "caption": "What are the signs of choking?\nAn object partly or fully blocks the airway.\nMild: they cough and can still speak and breathe. Severe: they cannot speak or cough or breathe. They may clutch the throat.\nThe face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-    "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-    "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
-  },
-  {
-    "topic": "cpr-v2-signs",
-    "file": "videos/cpr-v2-signs.mp4",
-    "length_s": 23.2,
-    "title": "Why do you need CPR?",
-    "caption": "Why do you need CPR?\nThe heart suddenly stops pumping and circulation around the body stops.\nThe person collapses and does not respond. They are not breathing or not breathing normally.\nEffective CPR raises the chance of survival.\n\nSource: Resuscitation Council UK, Basic Life Support (CPR) FAQs.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #cardiacarrest #lifesaving #heartstart #safetyfirst #workplacefirstaid #ukfirstaid",
-    "ca9": "PASS CA9_VIDEO_REVIEW_11.md"
-  }
+ {
+  "topic": "chest-compressions",
+  "file": "videos/chest-compressions.mp4",
+  "length_s": 29.6,
+  "title": "How do you do chest compressions?",
+  "caption": "How do you do chest compressions?\nHeel of one hand on the lower half of the breastbone. Place your other hand on top. Interlock your fingers.\nKeep your arms straight and your shoulders above the chest.\nLet the chest come back up fully after each push. Do not lean on the chest.\n\nSource: Resuscitation Council UK adult basic life support guidelines, 2025.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #chestcompressions #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #cardiacarrest #safetyfirst #workplacefirstaid #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_2.md (look4 file as posted; every line supported by RCUK adult BLS page rcuk_adult_bls_10Dec.txt)",
+  "note": "ALREADY BOOKED in Metricool for Mon 14 Dec 15:00 (post 466828917, made by CA7 before auto-scheduler): do not book again."
+ },
+ {
+  "topic": "seizure-v2-signs",
+  "file": "videos/seizure-v2-signs.mp4",
+  "length_s": 30.0,
+  "title": "What are the signs of a seizure?",
+  "caption": "What are the signs of a seizure?\nA seizure is a sudden burst of electrical activity in the brain.\nSudden collapse and the body goes stiff. Jerking movements. Some seizures are just a blank stare.\nAfterwards they are confused and sleepy.\n\nSource: NHS epilepsy information.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
+  "ca9": "HOLD: 'sudden burst' wording is not on a saved NHS page (CA9 14 Dec); reworded version being rebuilt. Do not schedule this file."
+ },
+ {
+  "topic": "cardiac-arrest-child-v1-what-happens",
+  "file": "videos/cardiac-arrest-child-v1-what-happens.mp4",
+  "length_s": 18.7,
+  "title": "What happens in a cardiac arrest in a child?",
+  "caption": "What happens in a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops.\nIn children it is most often caused by a breathing problem.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
+  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
+  "note": "No public source line yet: wording is from Esin's 12 Dec PDF draft; CA9 says RCUK page is broader. Add a UK source line before scheduling or post as is."
+ },
+ {
+  "topic": "cardiac-arrest-child-v2-signs",
+  "file": "videos/cardiac-arrest-child-v2-signs.mp4",
+  "length_s": 18.9,
+  "title": "What are the signs of a cardiac arrest in a child?",
+  "caption": "What are the signs of a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops. The child is unresponsive.\nNot breathing or not breathing normally.\n\nSource: Resuscitation Council UK, Basic Life Support (CPR) FAQs.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_3.md",
+  "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
+ },
+ {
+  "topic": "choking-adult-v1-what-happens",
+  "file": "videos/choking-adult-v1-what-happens.mp4",
+  "length_s": 17.4,
+  "title": "What happens in choking?",
+  "caption": "What happens in choking?\nAn object partly or fully blocks the airway.\nThe person cannot breathe properly. Their face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
+  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
+  "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
+ },
+ {
+  "topic": "choking-adult-v2-signs",
+  "file": "videos/choking-adult-v2-signs.mp4",
+  "length_s": 26.4,
+  "title": "What are the signs of choking?",
+  "caption": "What are the signs of choking?\nAn object partly or fully blocks the airway.\nMild: they cough and can still speak and breathe. Severe: they cannot speak or cough or breathe. They may clutch the throat.\nThe face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
+  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
+  "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
+ },
+ {
+  "topic": "cpr-v2-signs",
+  "file": "videos/cpr-v2-signs.mp4",
+  "length_s": 23.2,
+  "title": "Why do you need CPR?",
+  "caption": "Why do you need CPR?\nThe heart suddenly stops pumping and circulation around the body stops.\nThe person collapses and does not respond. They are not breathing or not breathing normally.\nEffective CPR raises the chance of survival.\n\nSource: Resuscitation Council UK, Basic Life Support (CPR) FAQs.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #cardiacarrest #lifesaving #heartstart #safetyfirst #workplacefirstaid #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_11.md"
+ },
+ {
+  "topic": "unresponsive-breathing-v3-what-to-do",
+  "file": "videos/unresponsive-breathing-v3-what-to-do.mp4",
+  "length_s": 29.9,
+  "title": "What do you do if someone is unresponsive but breathing normally?",
+  "caption": "What do you do if someone is unresponsive but breathing normally?\nCall 999 on speaker. Tilt the head back and lift the chin. Check their breathing.\nIf you do not suspect a serious injury use the recovery position. Keep checking the breathing.\nIf it stops being normal start CPR.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #recoveryposition #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #unresponsive #lifesaving #emergencyresponse #safetyfirst #workplacefirstaid #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_13.md",
+  "note": "FIX-LOW sources only: 'Keep checking the breathing' not on a saved UK page; 'serious injury' (saved RCUK page says trauma). Boss may review."
+ }
 ]
