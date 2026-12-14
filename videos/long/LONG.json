@@ -31,7 +31,7 @@
      "end_s": 124.8
     }
    ],
-   "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (report CA9_VIDEO_REPORT.md in core-aid-hq studio/reels/episode/long_ep02_bee_sting)"
+   "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (reports CA9_VIDEO_REPORT.md and CA9_VIDEO_REPORT_fix.md in core-aid-hq studio/reels/episode/long_ep02_bee_sting; video re-rendered once to change a phone prop from 999 to 111, re-checked PASS)"
   },
   {
    "episode": 3,
