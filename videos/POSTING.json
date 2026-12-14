@@ -342,5 +342,14 @@
   "title": "What do you do for a heart attack?",
   "caption": "What do you do for a heart attack?\n\nSource: NHS, heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #heartattacksigns #cardiacarrest #cpr #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
   "ca9": "HOLD: CA9 58 FIX: white unlit block over the 999 phone screen while it fades in (16.77-17.07 s) and out (18.77-19.0 s). FIX-LOW wording: 'Send for a defibrillator' not on the NHS page (NHS: if they stop responding and stop breathing, start CPR); 'circulation suddenly blocked' not NHS wording. Engine fix for the phone fade in progress (branch ca7/phone-fade-fix). Do not schedule."
+ },
+ {
+  "topic": "splinters",
+  "file": "videos/splinters.mp4",
+  "length_s": 37.3,
+  "title": "What is a splinter and what do you do?",
+  "caption": "What is a splinter and what do you do?\nA splinter is a small piece of wood or glass or metal stuck in the skin.\nClean the area with soap and water. Pull it out with clean tweezers the way it went in. Wash the area again and pat it dry then cover it.\nIf it is deep or will not come out get medical advice.\n\nSource: St John Ambulance, splinter first aid advice.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #splinter #splinters #minorinjury #woundcare #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #firstaidtips #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_59.md",
+  "note": "Rebuilt after CA9 55 FIX (squeeze line removed, redness sign removed, soap-and-water pill). UK source: St John Ambulance splinter page (no NHS splinter page exists). FIX-LOW: 'pain where it went in' and 'wash again' are generic hygiene, not SJA quotes; optional 'leave it and get medical advice' for deep splinters. Boss may review."
  }
 ]
