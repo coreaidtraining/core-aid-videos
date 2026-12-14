@@ -54,6 +54,28 @@
    ],
    "thumbnail": "videos/long/manny-and-the-sunny-day.jpg",
    "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (reports CA9_VIDEO_REPORT.md and CA9_VIDEO_REPORT_fix.md in core-aid-hq studio/reels/episode/long_ep03_sunburn)"
+  },
+  {
+   "episode": 4,
+   "file": "videos/long/manny-and-the-cupboard-surprise.mp4",
+   "length_s": 226,
+   "title": "Manny and the Cupboard Surprise | What to do if someone swallows something harmful | First aid for kids",
+   "description": "Kai finds a bottle under the kitchen sink. Is it a drink? Join Manny and friends to learn what to do if someone swallows something that is not food or drink, with a song to sing along to and a safe or not safe game. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS Poisoning page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheCupboardSurprise #KidsFirstAid #FirstAidForKids #KitchenSafety #SafetyAtHome #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Cupboard Surprise",
+    "kids first aid",
+    "first aid for kids",
+    "kitchen safety for kids",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-cupboard-surprise.jpg",
+   "ca9": "PASS CA9 VIDEO CHECK: PASS (script round 2, video check + delta after caption fix)"
   }
  ],
  "shorts": [
@@ -112,6 +134,34 @@
     "kids safety"
    ],
    "ca9": "PASS CA9 SHORTS CHECK: PASS 14 Dec 2026 (report CA9_SHORTS_REPORT.md, cut from the CA9-passed episode)"
+  },
+  {
+   "file": "videos/long/shorts/ep04-short1-bottle-under-the-sink.mp4",
+   "episode": "Manny and the Cupboard Surprise | What to do if someone swallows something harmful | First aid for kids",
+   "title": "Found a bottle under the sink? Tell a grown-up #Shorts",
+   "description": "Kai finds a bottle of cleaning liquid under the sink. It is not a drink, so he tells a grown-up straight away. A grown-up keeps cleaning liquids out of reach of children.\n\nSource: NHS Poisoning page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #KitchenSafety #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheCupboardSurprise #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "kitchen safety",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after caption fix)"
+  },
+  {
+   "file": "videos/long/shorts/ep04-short2-swallowed-something-harmful.mp4",
+   "episode": "Manny and the Cupboard Surprise | What to do if someone swallows something harmful | First aid for kids",
+   "title": "Swallowed something harmful? Tell a grown-up #Shorts",
+   "description": "If you think someone has swallowed something harmful, tell a grown-up straight away. A grown-up calls 999 or goes to the hospital and gives nothing to eat or drink.\n\nSource: NHS Poisoning page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #KitchenSafety #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheCupboardSurprise #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety",
+    "first aid for kids"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after caption fix)"
   }
  ]
 }
