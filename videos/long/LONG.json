@@ -1,0 +1,67 @@
+{
+ "episodes": [
+  {
+   "episode": 2,
+   "file": "videos/long/manny-and-the-busy-bee.mp4",
+   "length_s": 261,
+   "title": "Manny and the Busy Bee | What to do if a bee stings | First aid for kids",
+   "description": "Manny and his friends are having a picnic when a bee stings Kai. Join in and learn what to do, with a song to sing along to. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS insect bites and stings page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheBusyBee #KidsFirstAid #FirstAidForKids #BeeSting #BeeStings #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Busy Bee",
+    "kids first aid",
+    "first aid for kids",
+    "bee sting for kids",
+    "what to do if a bee stings",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-busy-bee.jpg",
+   "shorts_plan": [
+    {
+     "start_s": 25.3,
+     "end_s": 79.2
+    },
+    {
+     "start_s": 79.5,
+     "end_s": 124.8
+    }
+   ],
+   "ca9": "PASS CA9 VIDEO CHECK: PASS 14 Dec 2026 (report CA9_VIDEO_REPORT.md in core-aid-hq studio/reels/episode/long_ep02_bee_sting)"
+  }
+ ],
+ "shorts": [
+  {
+   "file": "videos/long/shorts/ep02-short1-bee-sting.mp4",
+   "episode": "Manny and the Busy Bee | What to do if a bee stings | First aid for kids",
+   "title": "A bee stung me! Tell a grown-up #Shorts",
+   "description": "Kai is stung by a bee. What happens next? A grown-up brushes the stinger sideways. Never tweezers.\n\nSource: NHS insect bites and stings page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #BeeSting #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheBusyBee #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "bee sting",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS 14 Dec 2026 (report CA9_SHORTS_REPORT.md, cut from the CA9-passed episode)"
+  },
+  {
+   "file": "videos/long/shorts/ep02-short2-wash-and-cool.mp4",
+   "episode": "Manny and the Busy Bee | What to do if a bee stings | First aid for kids",
+   "title": "Wash and cool a bee sting (a grown-up does it) #Shorts",
+   "description": "After a bee sting a grown-up washes the skin with soap and water, then cools it if it is swollen. Never scratch.\n\nSource: NHS insect bites and stings page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #BeeSting #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheBusyBee #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "bee sting",
+    "kids first aid",
+    "wash and cool",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS 14 Dec 2026 (report CA9_SHORTS_REPORT.md, cut from the CA9-passed episode)"
+  }
+ ]
+}
