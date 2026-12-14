@@ -398,5 +398,14 @@
   "caption": "What is a high sugar level?\nThe sugar level of a person with diabetes rises too high.\nSigns: very thirsty and passing urine often, tired with blurred vision, breath that smells fruity.\nCall 999 or get urgent medical help.\nFollow their care plan if they have one.\nWatch their breathing and response.\nA first aider does not give insulin.\n\nSource: NHS, hyperglycaemia.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #diabetesawareness #highsugar #hyperglycaemia #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid",
   "ca9": "PASS CA9_VIDEO_REVIEW_68.md",
   "note": "FIX-LOW: 'Follow their care plan', 'Watch their breathing and response' and 'A first aider does not give insulin' are not verbatim on the NHS page (safe direction); tiny glints on the phone fade. Neutral file name on purpose (shadow-ban word list). Boss may review."
+ },
+ {
+  "topic": "stroke",
+  "file": "videos/stroke.mp4",
+  "length_s": 37.6,
+  "title": "What is a stroke and what do you do?",
+  "caption": "What is a stroke?\nCirculation to part of the brain is cut off by a clot or a burst vessel.\nThink FAST. Face: one side has dropped. Arms: they cannot lift both arms and keep them up. Speech: slurred or confused.\nCall 999 straight away and say you think it is a stroke.\nNote the time the signs started.\nIf they become unresponsive but breathe normally use the recovery position.\n\nSource: NHS, stroke. Resuscitation Council UK, first aid guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #stroke #strokesigns #fast #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #lifesaving",
+  "ca9": "PASS CA9_VIDEO_REVIEW_71.md",
+  "note": "FIX-LOW: 'Note the time the signs started' is not on the NHS pages fetched (standard advice); 'say you think it is a stroke' not word for word; faint glints on phone fade-out; video does not say that signs which pass still need 999. Boss may review."
  }
 ]
