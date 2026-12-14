@@ -228,5 +228,14 @@
   "caption": "How do you do CPR correctly?\nCall 999 on speaker.\nHeel of one hand on the lower half of the breastbone.\nOther hand on top. Interlock your fingers.\nArms straight. Shoulders above the chest.\nLet the chest come back up. Do not lean.\nUse the defibrillator as soon as it arrives. Do not stop until help takes over.\n\nSource: Resuscitation Council UK, adult basic life support guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #cpr #cprtraining #lifesaving #defibrillator #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #cardiacarrest #workplacefirstaid #ukfirstaid",
   "ca9": "PASS CA9_VIDEO_REVIEW_37.md",
   "note": "FIX-LOW: brief 0.2 s black square (~3.3 s) and 0.4 s white patch over the phone (~6 s); interlock hard to confirm at this angle; never says 'not breathing normally' as the CPR trigger. Boss may review."
+ },
+ {
+  "topic": "explainer-stroke",
+  "file": "videos/stroke-explainer.mp4",
+  "length_s": 37.0,
+  "title": "Stroke: think FAST",
+  "caption": "Would you spot a stroke? Think FAST.\nA stroke is when circulation stops reaching part of the brain. It needs urgent medical help.\nFace: one side may droop and it may be hard to smile.\nArms: they may not be able to fully lift both arms and keep them there.\nSpeech: they may slur their words or sound confused.\nTime: call 999.\nOther signs include weakness or numbness down one side, blurred vision or a severe headache. Signs can stop after a short time. Even then, call 999 straight away.\n\nSource: NHS, Stroke and Stroke symptoms.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #stroke #strokeawareness #actFAST #thinkFAST #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #emergencyresponse #savealife",
+  "ca9": "PASS studio/explainer/stroke/CA9_VIDEO_CHECK.md",
+  "note": "Boss is first reviewer."
  }
 ]
