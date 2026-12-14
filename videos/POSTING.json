@@ -339,10 +339,11 @@
  {
   "topic": "heart-attack",
   "file": "videos/heart-attack-what-to-do.mp4",
-  "length_s": 34.9,
+  "length_s": 34.1,
   "title": "What do you do for a heart attack?",
   "caption": "What do you do for a heart attack?\n\nSource: NHS, heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #heartattacksigns #cardiacarrest #cpr #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
-  "ca9": "HOLD: CA9 58 FIX: white unlit block over the 999 phone screen while it fades in (16.77-17.07 s) and out (18.77-19.0 s). FIX-LOW wording: 'Send for a defibrillator' not on the NHS page (NHS: if they stop responding and stop breathing, start CPR); 'circulation suddenly blocked' not NHS wording. Engine fix for the phone fade in progress (branch ca7/phone-fade-fix). Do not schedule."
+  "ca9": "PASS CA9_VIDEO_REVIEW_65.md",
+  "note": "FIX-LOW: 'Stay with them and keep them calm' is RCUK chest-pain wording, not on the NHS heart attack page; 'part of the heart muscle' is RCUK wording; one-frame faint grey square on the head at 16.4 s and faint glints on the phone at 18.5 s; TTS says 'Sweeting' for sweating, listen once. Aspirin deliberately not mentioned. Boss may review."
  },
  {
   "topic": "splinters",
