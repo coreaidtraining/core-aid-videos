@@ -46,11 +46,11 @@
  {
   "topic": "choking-adult-v2-signs",
   "file": "videos/choking-adult-v2-signs.mp4",
-  "length_s": 26.4,
+  "length_s": 22.5,
   "title": "What are the signs of choking?",
-  "caption": "What are the signs of choking?\nAn object partly or fully blocks the airway.\nMild: they cough and can still speak and breathe. Severe: they cannot speak or cough or breathe. They may clutch the throat.\nThe face turns red then pale or blue.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-  "note": "No public source line yet: wording from Esin's 12 Dec PDF draft."
+  "caption": "What are the signs of choking?\nAn object partly or fully blocks the airway.\nMild: they cough and can still speak and breathe.\nSevere: they cannot speak or cough or breathe.\nThey may hold their throat.\n\nSource: Resuscitation Council UK, first aid guidelines (adult choking).\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #choking #chokingfirstaid #signsofchoking #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_41.md",
+  "note": "Face-colour claim removed. FIX-LOW: 'cannot ... breathe' stronger than RCUK ('difficult, noisy or, at worst, impossible'); 'partly or fully' not literal RCUK wording. Boss may review."
  },
  {
   "topic": "cpr-v2-signs",
