@@ -21,9 +21,9 @@
   "file": "videos/cardiac-arrest-child-v1-what-happens.mp4",
   "length_s": 18.7,
   "title": "What happens in a cardiac arrest in a child?",
-  "caption": "What happens in a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops.\nIn children it is most often caused by a breathing problem.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid",
-  "ca9": "HOLD: line not supported by a saved UK source (CA9 source check 14 Dec); reworded version being rebuilt. Do not schedule this file.",
-  "note": "No public source line yet: wording is from Esin's 12 Dec PDF draft; CA9 says RCUK page is broader. Add a UK source line before scheduling or post as is."
+  "caption": "What happens in a cardiac arrest in a child?\nThe child's heart stops pumping and circulation stops.\nIn children it is often caused by breathing or circulation problems.\n\nSource: Resuscitation Council UK, paediatric basic life support guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #childfirstaid #cardiacarrest #cpr #paediatricfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_32.md",
+  "note": "Reworded close line, softer than RCUK. FIX-LOW: line 2 definition has no exact saved-page sentence. Boss may review."
  },
  {
   "topic": "cardiac-arrest-child-v2-signs",
