@@ -329,14 +329,6 @@
   "note": "FIX-LOW (cosmetic): baby head cuts a small notch in the phone corner; faint glints at 9.1 s phone fade-out. Words say no breath count on purpose (RCUK says five initial breaths). Earlier black-block fault fixed. Boss may review."
  },
  {
-  "topic": "low-sugar-level",
-  "file": "videos/low-sugar-level-what-to-do.mp4",
-  "length_s": 31.8,
-  "title": "Diabetes: what to do for a low sugar level",
-  "caption": "Diabetes: what to do for a low sugar level\n\nSource: NHS, hypoglycaemia.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #diabetesawareness #lowsugar #hypo #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
-  "ca9": "HOLD: CA9 57 FIX: the 999 phone pops in with a white rectangle over the top of the screen for 0.17 s (23.30-23.47 s). Also FIX-LOW wording: 'pale skin' and 'sit them down' not on the NHS page; add 'if they are awake' before the sugar step. Words, length and banned words pass. Do not schedule until fixed or boss accepts."
- },
- {
   "topic": "heart-attack",
   "file": "videos/heart-attack-what-to-do.mp4",
   "length_s": 34.1,
@@ -488,5 +480,14 @@
   "caption": "What is a bruise?\nDamage under the skin after a knock.\nSigns: pain and swelling. It can be hard to use the area normally.\nHold a cold compress on it.\nRaise and support the area.\nA bump on the head: treat it as a head injury.\n\nSource: NHS, sprains and strains. NHS, head injury and concussion. St John Ambulance, bruise first aid.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #bruise #bumps #coldcompress #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #headinjury",
   "ca9": "PASS CA9_VIDEO_REVIEW_80.md",
   "note": "FIX-LOW: no NHS bruise page exists (404), bruise basics rest on St John Ambulance; 'hard to use the area' is from the NHS sprains page; cold compress line omits time limit and not on bare skin; head line has no follow-up and the video has no urgent-help line. Boss may review."
+ },
+ {
+  "topic": "low-sugar-level",
+  "file": "videos/low-sugar-level.mp4",
+  "length_s": 32.7,
+  "title": "What is a low sugar level and what do you do?",
+  "caption": "What is a low sugar level?\nThe sugar level of a person with diabetes drops too low.\nSigns: hungry shaky and sweating. A fast pounding heartbeat. Confused or behaving oddly.\nStay with them.\nIf they are awake give a fast-acting sugar for example fruit juice.\nIf they do not improve or get worse call 999.\n\nSource: NHS, hypoglycaemia. St John Ambulance, diabetes first aid.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #hypo #hypoglycaemia #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid #999",
+  "ca9": "PASS CA9_VIDEO_REVIEW_82.md",
+  "note": "Replaces the held version (CA9 57). FIX-LOW: 'or get worse' not verbatim on NHS or SJA pages (NHS 999 trigger is narrower: not responding normally or unconscious); no explicit 'no food or drink if unconscious' line ('if awake' covers it); stray SLOW MOTION label over lungs view on 'Stay with them'. Boss may review."
  }
 ]
