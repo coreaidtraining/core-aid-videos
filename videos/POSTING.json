@@ -361,5 +361,14 @@
   "caption": "What is a head injury and what do you do?\nAny blow to the head.\nSigns: any loss of response even brief, a headache that gets worse, drowsy or confused or memory loss.\nHold a cold compress on the bump. Watch them closely. Signs can appear hours later.\nCall 999 for any serious sign. With a serious head injury assume the neck may be injured too.\n\nSource: NHS, head injury and concussion.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #headinjury #concussion #headinjuryfirstaid #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #firstaidtips #ukfirstaid #workplacefirstaid",
   "ca9": "PASS CA9_VIDEO_REVIEW_60.md",
   "note": "First 3D video built on the phone engine fix: 999 phone fade clean. FIX-LOW: 'headache that gets worse', 'signs can appear hours later' and the neck line are broader than the NHS 999 list (safe direction); optional rewrite 'Call 999 if they do not wake or get worse'. Boss may review."
+ },
+ {
+  "topic": "dislocation",
+  "file": "videos/dislocation.mp4",
+  "length_s": 33.1,
+  "title": "What is a dislocation?",
+  "caption": "What is a dislocation?\nA bone is forced out of its normal position at a joint.\nSigns: pain, the joint looks out of shape, they cannot move it.\nDo not try to put it back.\nSupport it in the most comfortable position with padding or a sling.\nGet them to hospital or call 999.\n\nSource: NHS, dislocated shoulder.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #dislocation #dislocatedshoulder #jointinjury #firstaidtips #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #safetyfirst #ukfirstaid #workplacefirstaid",
+  "ca9": "PASS CA9_VIDEO_REVIEW_64.md",
+  "note": "FIX-LOW: NHS page says 'painful, bruised or swollen' (video says 'severe pain'); 'most comfortable position with padding' is not verbatim on the NHS dislocated-shoulder page (it says sling or towel). Boss may review."
  }
 ]
