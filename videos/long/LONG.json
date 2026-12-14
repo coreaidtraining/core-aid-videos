@@ -98,6 +98,28 @@
    ],
    "thumbnail": "videos/long/manny-and-the-park-race.jpg",
    "ca9": "PASS CA9 VIDEO CHECK: PASS (script round 2, video check, delta after inhaler fix)"
+  },
+  {
+   "episode": 6,
+   "file": "videos/long/manny-and-the-wobbly-assembly.mp4",
+   "length_s": 212,
+   "title": "Manny and the Wobbly Assembly | What to do if someone faints | First aid for kids",
+   "description": "It is a warm day in the school hall and Kai feels dizzy and hot. Join Manny and friends to learn what a grown-up does if someone faints, with a song to sing along to and a legs up game. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS Fainting page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheWobblyAssembly #KidsFirstAid #FirstAidForKids #FaintingForKids #SchoolSafety #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Wobbly Assembly",
+    "kids first aid",
+    "first aid for kids",
+    "fainting for kids",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-wobbly-assembly.jpg",
+   "ca9": "PASS CA9 VIDEO CHECK: PASS (script round 2, video check FIX fixed, delta 1 and 2 PASS)"
   }
  ],
  "shorts": [
@@ -212,6 +234,34 @@
     "kids safety"
    ],
    "ca9": "PASS CA9 SHORTS CHECK: PASS (after inhaler fix)"
+  },
+  {
+   "file": "videos/long/shorts/ep06-short1-dizzy-and-hot.mp4",
+   "episode": "Manny and the Wobbly Assembly | What to do if someone faints | First aid for kids",
+   "title": "Feeling dizzy and hot? Tell a grown-up #Shorts",
+   "description": "Kai feels dizzy and hot in the school hall. He tells a grown-up straight away. A grown-up helps him sit down with his head lowered between his knees and gives him some water.\n\nSource: NHS Fainting page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #FaintingForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheWobblyAssembly #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "fainting for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after visual fixes, delta 2)"
+  },
+  {
+   "file": "videos/long/shorts/ep06-short2-someone-faints.mp4",
+   "episode": "Manny and the Wobbly Assembly | What to do if someone faints | First aid for kids",
+   "title": "Someone faints? Tell a grown-up #Shorts",
+   "description": "If someone faints, tell a grown-up straight away. A grown-up checks they are breathing then lays them on their back and raises their legs. Usually someone who has fainted wakes up within 30 seconds.\n\nSource: NHS Fainting page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #FaintingForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheWobblyAssembly #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "fainting for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after visual fixes, delta 2)"
   }
  ]
 }
