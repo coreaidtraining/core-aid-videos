@@ -282,5 +282,14 @@
   "caption": "What happens with serious wounds?\nA serious cut losing so much that it threatens life.\nSigns of shock can follow.\n\nSource: Resuscitation Council UK, first aid guidelines.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #seriouswounds #shock #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #emergencyresponse #ukfirstaid",
   "ca9": "PASS CA9_VIDEO_REVIEW_45.md",
   "note": "Neutral file name on purpose (shadow-ban word list). FIX-LOW: definition is a loose paraphrase of RCUK; no saved NHS page on shock. Boss may review."
+ },
+ {
+  "topic": "severe-bleeding-v2-signs",
+  "file": "videos/serious-wounds-v2-signs.mp4",
+  "length_s": 22.8,
+  "title": "What are the signs of serious wounds?",
+  "caption": "What are the signs of serious wounds?\nA serious cut losing so much that it threatens life.\nSpurting or pouring or pooling from the wound.\nClothing soaked red.\nPale cold clammy skin and a fast pulse.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #seriouswounds #shock #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #workplacefirstaid #emergencyresponse #ukfirstaid",
+  "ca9": "HOLD: CA9 video check 47 passed the render, but no saved UK source supports the signs lines (spurting or pooling, clothing soaked red, pale cold clammy skin and fast pulse). Do not schedule until a UK source page is saved (e.g. RCUK or NHS) and the lines are re-checked.",
+  "note": "Same rule as the face-colour lines (unsupported signs from the PDF draft). The 'Clothing soaked red' shot shows no clothing. Neutral file name on purpose."
  }
 ]
