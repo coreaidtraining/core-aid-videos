@@ -115,11 +115,11 @@
  {
   "topic": "explainer-choking-child",
   "file": "videos/choking-child-explainer.mp4",
-  "length_s": 48.9,
+  "length_s": 48.8,
   "title": "What to do if a child is choking",
-  "caption": "What do you do if a child is choking?\nSmall objects can get stuck in a child's airway and cause choking. Coughing loudly? Encourage them to keep coughing and stay with them.\nCough silent or they can't breathe in properly? Shout for help and check they're still conscious. Lean them forward and give sharp back blows from behind.\nStill stuck? Give abdominal thrusts, never on a baby. Not out? Call 999 and keep repeating back blows and thrusts until help arrives.\nIf they become unconscious, start CPR. Even if it comes out, get medical help.\n\nSource: NHS, How to stop a child from choking.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #choking #childchoking #paediatricfirstaid #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #parenting #childsafety #schoolsafety #londonbusiness #healthandsafety #ukfirstaid #nursery",
-  "ca9": "HOLD CA9 VIDEO CHECK PASS (round 2) but steps not yet confirmed against current RCUK paediatric choking guidance (saved RCUK page covers adults only). Boss first reviewer.",
-  "note": "Scheduler: do not book until ca9 starts with PASS. CA7 holds this; flip to PASS after the RCUK paediatric choking check."
+  "caption": "What do you do if a child is choking?\nSmall objects can get stuck in a child's airway and cause choking. Coughing loudly? Encourage them to keep coughing and stay with them.\nCough silent or they can't breathe in properly? Shout for help, call 999 on speaker and check they're still conscious. Lean them forward and give sharp back blows from behind.\nStill stuck? Give abdominal thrusts, never on a baby. Not out? Keep repeating back blows and thrusts until help arrives.\nIf they become unconscious, start CPR. Even if it comes out, get medical help.\n\nSource: Resuscitation Council UK, Paediatric choking algorithm 2025; NHS, How to stop a child from choking.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #choking #childchoking #paediatricfirstaid #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #parenting #childsafety #schoolsafety #londonbusiness #healthandsafety #ukfirstaid #nursery",
+  "ca9": "PASS studio/explainer/choking/CA9_VIDEO_CHECK.md (RCUK paediatric choking algorithm 2025 checked: 999 on speaker as soon as cough ineffective)",
+  "note": "Boss is first reviewer."
  },
  {
   "topic": "explainer-heart-attack-vs-cardiac-arrest",
