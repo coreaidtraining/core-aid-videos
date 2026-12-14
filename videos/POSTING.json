@@ -129,5 +129,14 @@
   "caption": "Heart attack or cardiac arrest? They are not the same thing.\nA heart attack happens when circulation to the heart is blocked. Signs include crushing or squeezing chest pain that may spread to the arm, neck or jaw.\nCall 999. Sit them on the floor with knees bent and back supported. Keep checking they're still responding and breathing.\nCardiac arrest is different: the heart stops suddenly and they lose consciousness. If someone stops responding and stops breathing, start CPR.\n\nSource: NHS, Heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #cardiacarrest #cpr #hearthealth #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #chestpain #lifesaving",
   "ca9": "HOLD CA9 VIDEO CHECK PASS but line 'stops breathing' should read 'not breathing or not breathing normally' (RCUK); 'knees bent' posture is NHS-only. Rebuild queued.",
   "note": "Scheduler: do not book until ca9 starts with PASS."
+ },
+ {
+  "topic": "explainer-anaphylaxis",
+  "file": "videos/anaphylaxis-explainer.mp4",
+  "length_s": 37.7,
+  "title": "Severe allergic reaction: what to do",
+  "caption": "What do you do in a severe allergic reaction?\nA severe allergic reaction can happen very quickly. It can be caused by food, medicine or insect stings.\nSigns include a swollen throat and tongue, difficulty breathing or swallowing and feeling faint.\nUse their adrenaline auto-injector if they have one. Call 999 and say you think it's anaphylaxis.\nLie them down and raise their legs. If breathing is hard, sit them up slowly. Do not let them stand or walk, even if they feel better.\n\nSource: NHS, Anaphylaxis.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #anaphylaxis #allergy #allergicreaction #foodallergy #firstaidtraining #firstaidatwork #learnfirstaid #coreaidtraining #workplacesafety #londonbusiness #healthandsafety #ukfirstaid #allergyawareness #schoolsafety",
+  "ca9": "PASS studio/explainer/anaphylaxis/CA9_VIDEO_CHECK.md",
+  "note": "Matches RCUK (999, lie down, adrenaline). 'Raise their legs' is NHS-only wording, not on the saved RCUK page. Boss is first reviewer."
  }
 ]
