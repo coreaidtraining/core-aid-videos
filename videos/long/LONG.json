@@ -76,6 +76,28 @@
    ],
    "thumbnail": "videos/long/manny-and-the-cupboard-surprise.jpg",
    "ca9": "PASS CA9 VIDEO CHECK: PASS (script round 2, video check + delta after caption fix)"
+  },
+  {
+   "episode": 5,
+   "file": "videos/long/manny-and-the-park-race.mp4",
+   "length_s": 221,
+   "title": "Manny and the Park Race | What to do if someone finds it hard to breathe | First aid for kids",
+   "description": "Kai runs a race in the park and finds it hard to breathe. Join Manny and friends to learn what a grown-up does, with a song to sing along to and a tall and calm game. This episode is for children aged 4 to 8 to watch with a grown-up.\n\nSource: NHS Asthma attack page (nhs.uk).\n\nTell a grown-up straight away.\n\n#MannyAndTheParkRace #KidsFirstAid #FirstAidForKids #AsthmaForKids #AsthmaAwareness #TellAGrownUp #KidsSafety #SafetyForKids #ChildrenSafety #LearnWithManny #KidsLearning #KidsCartoon #UKKids #CoreAidTraining #HealthAndSafetyForKids",
+   "tags": [
+    "Manny and the Park Race",
+    "kids first aid",
+    "first aid for kids",
+    "asthma for kids",
+    "tell a grown-up",
+    "children safety",
+    "kids learning",
+    "Manny",
+    "kids cartoon",
+    "UK kids",
+    "Core Aid Training"
+   ],
+   "thumbnail": "videos/long/manny-and-the-park-race.jpg",
+   "ca9": "PASS CA9 VIDEO CHECK: PASS (script round 2, video check, delta after inhaler fix)"
   }
  ],
  "shorts": [
@@ -162,6 +184,34 @@
     "first aid for kids"
    ],
    "ca9": "PASS CA9 SHORTS CHECK: PASS (after caption fix)"
+  },
+  {
+   "file": "videos/long/shorts/ep05-short1-race-in-the-park.mp4",
+   "episode": "Manny and the Park Race | What to do if someone finds it hard to breathe | First aid for kids",
+   "title": "Out of breath after a race? Tell a grown-up #Shorts",
+   "description": "Kai finds it hard to breathe after a race in the park. He tells a grown-up straight away. A grown-up helps him sit up straight and stay calm and uses his blue inhaler.\n\nSource: NHS Asthma attack page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #AsthmaForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheParkRace #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "asthma for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after inhaler fix)"
+  },
+  {
+   "file": "videos/long/shorts/ep05-short2-someone-feels-worse.mp4",
+   "episode": "Manny and the Park Race | What to do if someone finds it hard to breathe | First aid for kids",
+   "title": "Someone feels worse? Tell a grown-up #Shorts",
+   "description": "If someone finds it hard to breathe and feels worse, or has no inhaler, a grown-up calls 999. Sitting up straight helps with breathing.\n\nSource: NHS Asthma attack page (nhs.uk).\n\nTell a grown-up straight away.\n\n#Shorts #KidsFirstAid #AsthmaForKids #TellAGrownUp #KidsSafety #FirstAidForKids #MannyAndTheParkRace #KidsLearning #UKKids #CoreAidTraining",
+   "tags": [
+    "asthma for kids",
+    "kids first aid",
+    "tell a grown-up",
+    "Manny",
+    "kids safety"
+   ],
+   "ca9": "PASS CA9 SHORTS CHECK: PASS (after inhaler fix)"
   }
  ]
 }
