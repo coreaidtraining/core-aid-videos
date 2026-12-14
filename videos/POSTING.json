@@ -334,5 +334,13 @@
   "title": "Diabetes: what to do for a low sugar level",
   "caption": "Diabetes: what to do for a low sugar level\n\nSource: NHS, low blood sugar (hypoglycaemia).\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #diabetes #diabetesawareness #lowsugar #hypo #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
   "ca9": "HOLD: CA9 57 FIX: the 999 phone pops in with a white rectangle over the top of the screen for 0.17 s (23.30-23.47 s). Also FIX-LOW wording: 'pale skin' and 'sit them down' not on the NHS page; add 'if they are awake' before the sugar step. Words, length and banned words pass. Do not schedule until fixed or boss accepts."
+ },
+ {
+  "topic": "heart-attack",
+  "file": "videos/heart-attack-what-to-do.mp4",
+  "length_s": 34.9,
+  "title": "What do you do for a heart attack?",
+  "caption": "What do you do for a heart attack?\n\nSource: NHS, heart attack.\n\nBook a free 20-minute consultation. Link in bio: linktr.ee/coreaidtraining\n\n#firstaid #heartattack #heartattacksigns #cardiacarrest #cpr #firstaidtraining #firstaidatwork #workplacesafety #londonbusiness #healthandsafety #coreaidtraining #learnfirstaid #lifesaving #safetyfirst #ukfirstaid",
+  "ca9": "HOLD: CA9 58 FIX: white unlit block over the 999 phone screen while it fades in (16.77-17.07 s) and out (18.77-19.0 s). FIX-LOW wording: 'Send for a defibrillator' not on the NHS page (NHS: if they stop responding and stop breathing, start CPR); 'circulation suddenly blocked' not NHS wording. Engine fix for the phone fade in progress (branch ca7/phone-fade-fix). Do not schedule."
  }
 ]
